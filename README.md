@@ -34,4 +34,10 @@ All tools and instant digital downloads are available with secure global checkou
 
 ---
 
+## Technical Guides & Playbooks
+- [**Stop Ruining Shorts Retention: Zero-Dependency Python Netflix CPS Subtitle Checker & FFmpeg ASS Guide**](https://gist.github.com/Liux1663/1075a110e675fce87a53dab91350ec7b)
+- [**Stop Fixing Broken Scrapers: 4 Official US Federal JSON Feeds (CISA KEV, SEC Form 4, openFDA) for n8n & AI Agents**](https://gist.github.com/Liux1663/9ac19fdfb51741c04052923e8e33ccbe)
+
+---
+
 Browse all 13 live products: **[https://www.creem.io/stores/pulsedata-labs](https://www.creem.io/stores/pulsedata-labs)**
