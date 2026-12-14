@@ -29,6 +29,7 @@ All tools and instant digital downloads are available with secure global checkou
 - [**PulseLLM AI SEO Pro for WordPress ($39)**](https://www.creem.io/product/prod_43ENkIJwGGhbmg4fEzKor7) — Unlimited WooCommerce exports, `/llms-full.txt` generation & Markdown mirrors for ChatGPT Search / Perplexity.
 
 ### StillInkStudio — 2027 Minimalist Sumi-e Zen Cat Printables
+- [**🔥 2027 Sumi-e Zen Cat Complete Mega Bundle — All 3 Bestsellers ($19.99, Save 33%)**](https://www.creem.io/product/prod_66WGs8IjJWZBiPykyGAQzp) — Planner + Calendar + 4-Pack 300-DPI Wall Art in one instant ZIP download (`$29.97` value).
 - [**2027 Sumi-e Zen Cat Weekly Planner & Habit Tracker — 134 Pages ($9.99)**](https://www.creem.io/product/prod_2T97ss9oq0NF7C2HfxpAKN) — US Letter + A4 + iPad GoodNotes/Notability ready.
 - [**2027 Sumi-e Zen Cat Printable Wall & Desk Calendar ($9.99)**](https://www.creem.io/product/prod_1NMPDvPS39VqW9QVptEdG4) — 12 seasonal East Asian ink-wash cat artworks, trim-and-frame zero-waste design.
 - [**4-Pack Minimalist Sumi-e Zen Cat Printable Wall Art — 300 DPI ($9.99)**](https://www.creem.io/product/prod_wRIax9R4NhJQ0lgEfNhw2) — 13 high-res files (`8x10"`, `12x16"`, `A3` + bonus 4K ultra-wide wallpaper).
