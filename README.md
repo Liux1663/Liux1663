@@ -22,6 +22,7 @@ Building **zero-bloat developer tools, MCP servers, AI video localization pipeli
 All tools and instant digital downloads are available with secure global checkout on [**Creem.io**](https://www.creem.io/stores/pulsedata-labs):
 
 ### Creator, AI & Developer Automation
+- [**Micro-World Viral ASMR Creator Kit — 50 Prompts + FFmpeg Script ($19)**](https://www.creem.io/product/prod_685fipCpvwXoXcvwqz9IOl) — 50 grounded 1cm food-build Lock-Frame + 1080p ASMR prompts, 4-Act retention playbook & zero-dependency FFmpeg `-14 LUFS` mastering script.
 - [**SubFlow Studio Creator Pro ($15/mo)**](https://www.creem.io/product/prod_1nnNKIrsXaFCWvrG2E4fAG) — Unlimited context-aware AI subtitle localization (`SRT/VTT/ASS`), Netflix CPS QC & live 9:16/16:9 preview ([Try Free Web App](https://subflow-studio.onrender.com/)).
 - [**PulseData Production n8n Automation Vault ($39)**](https://www.creem.io/product/prod_NSdcURLOblF82z06rdLwE) — 4 import-ready, zero-scraper production n8n workflows (CISA KEV zero-day alerts, SEC Form 4 executive cash-buys, FDA Class I recalls, Shopify competitor spy).
 - [**US Official Compliance & Stock Market CSV Dataset Bundle ($79)**](https://www.creem.io/product/prod_1MUwG2ighoB02LIPmw9ZQd) — 13,659 clean, Excel/Airtable/Python-ready rows across CISA KEV, FDA Recalls & 10,000+ US SEC tickers.
