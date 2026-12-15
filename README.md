@@ -4,6 +4,10 @@ Building **zero-bloat developer tools, MCP servers, AI video localization pipeli
 
 [![Visit PulseData Labs Store](https://img.shields.io/badge/Storefront-PulseData%20Labs%20on%20Creem.io-10b981?style=for-the-badge)](https://www.creem.io/stores/pulsedata-labs)
 [![Try SubFlow Studio](https://img.shields.io/badge/Live%20Web%20App-SubFlow%20Studio-6366f1?style=for-the-badge)](https://subflow-studio.onrender.com/)
+[![Hire on Fiverr](https://img.shields.io/badge/Fiverr-AI%20Food%20Commercials%20%26%20Python-1dbf73?style=for-the-badge)](https://www.fiverr.com/pulsedata_dev)
+
+[![pulsedata-mcp Glama Score](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Liux1663/pulsedata-mcp)
+[![pdf-invoice-excel-mcp Glama Score](https://glama.ai/mcp/servers/Liux1663/pdf-invoice-excel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Liux1663/pdf-invoice-excel-mcp)
 
 ---
 
@@ -42,4 +46,4 @@ All tools and instant digital downloads are available with secure global checkou
 
 ---
 
-Browse all 13 live products: **[https://www.creem.io/stores/pulsedata-labs](https://www.creem.io/stores/pulsedata-labs)**
+Browse all 15 live products: **[https://www.creem.io/stores/pulsedata-labs](https://www.creem.io/stores/pulsedata-labs)** · Custom engineering & commercial AI videos: **[Fiverr `@pulsedata_dev`](https://www.fiverr.com/pulsedata_dev)**
